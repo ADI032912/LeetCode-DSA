@@ -1,20 +1,21 @@
 class Solution {
     public String resultingString(String s) {
-        StringBuilder sb = new StringBuilder(s.length());
+       int n = s.length();
+        char[] stack = new char[n];
+        int top = -1;
 
-        for (int i = 0; i < s.length(); i++) {
+        for (int i = 0; i < n; i++) {
             char c = s.charAt(i);
-            int len = sb.length();
-            if (len > 0 && isCircularConsecutive(sb.charAt(len - 1), c)) {
-                sb.deleteCharAt(len - 1);
+            if (top >= 0 && isCircularConsecutive(stack[top], c)) {
+                top--;
             } else {
-                sb.append(c);
+                stack[++top] = c;
             }
         }
 
-        return sb.toString();
+        return new String(stack, 0, top + 1);
     }
-    private boolean isCircularConsecutive(char a, char b) {
+   private boolean isCircularConsecutive(char a, char b) {
         int diff = a - b;
         if (diff < 0) {
             diff = -diff;
