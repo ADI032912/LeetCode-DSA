@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/ADI032912/LeetCode-DSA/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/ADI032912/LeetCode-DSA/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/ADI032912/LeetCode-DSA/tree/master/1752-check-if-array-is-sorted-and-rotated) |
+| [1992-find-all-groups-of-farmland](https://github.com/ADI032912/LeetCode-DSA/tree/master/1992-find-all-groups-of-farmland) |
 | [2256-minimum-average-difference](https://github.com/ADI032912/LeetCode-DSA/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/ADI032912/LeetCode-DSA/tree/master/2295-replace-elements-in-an-array) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/ADI032912/LeetCode-DSA/tree/master/2567-minimum-score-by-changing-two-elements) |
@@ -150,12 +151,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0111-minimum-depth-of-binary-tree](https://github.com/ADI032912/LeetCode-DSA/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/ADI032912/LeetCode-DSA/tree/master/0112-path-sum) |
 | [0129-sum-root-to-leaf-numbers](https://github.com/ADI032912/LeetCode-DSA/tree/master/0129-sum-root-to-leaf-numbers) |
+| [1992-find-all-groups-of-farmland](https://github.com/ADI032912/LeetCode-DSA/tree/master/1992-find-all-groups-of-farmland) |
 ## Breadth-First Search
 |  |
 | ------- |
 | [0101-symmetric-tree](https://github.com/ADI032912/LeetCode-DSA/tree/master/0101-symmetric-tree) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/ADI032912/LeetCode-DSA/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/ADI032912/LeetCode-DSA/tree/master/0112-path-sum) |
+| [1992-find-all-groups-of-farmland](https://github.com/ADI032912/LeetCode-DSA/tree/master/1992-find-all-groups-of-farmland) |
 ## Binary Tree
 |  |
 | ------- |
@@ -393,4 +396,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2256-minimum-average-difference](https://github.com/ADI032912/LeetCode-DSA/tree/master/2256-minimum-average-difference) |
+## Matrix
+|  |
+| ------- |
+| [1992-find-all-groups-of-farmland](https://github.com/ADI032912/LeetCode-DSA/tree/master/1992-find-all-groups-of-farmland) |
 <!---LeetCode Topics End-->
