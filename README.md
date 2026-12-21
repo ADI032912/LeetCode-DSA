@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/ADI032912/LeetCode-DSA/tree/master/0011-container-with-most-water) |
+| [0014-longest-common-prefix](https://github.com/ADI032912/LeetCode-DSA/tree/master/0014-longest-common-prefix) |
 | [0041-first-missing-positive](https://github.com/ADI032912/LeetCode-DSA/tree/master/0041-first-missing-positive) |
 | [0042-trapping-rain-water](https://github.com/ADI032912/LeetCode-DSA/tree/master/0042-trapping-rain-water) |
 | [0075-sort-colors](https://github.com/ADI032912/LeetCode-DSA/tree/master/0075-sort-colors) |
@@ -178,6 +179,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/ADI032912/LeetCode-DSA/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0014-longest-common-prefix](https://github.com/ADI032912/LeetCode-DSA/tree/master/0014-longest-common-prefix) |
 | [0022-generate-parentheses](https://github.com/ADI032912/LeetCode-DSA/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/ADI032912/LeetCode-DSA/tree/master/0032-longest-valid-parentheses) |
 | [0038-count-and-say](https://github.com/ADI032912/LeetCode-DSA/tree/master/0038-count-and-say) |
@@ -407,4 +409,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1992-find-all-groups-of-farmland](https://github.com/ADI032912/LeetCode-DSA/tree/master/1992-find-all-groups-of-farmland) |
+## Trie
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/ADI032912/LeetCode-DSA/tree/master/0014-longest-common-prefix) |
 <!---LeetCode Topics End-->
