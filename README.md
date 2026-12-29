@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0011-container-with-most-water](https://github.com/ADI032912/LeetCode-DSA/tree/master/0011-container-with-most-water) |
 | [0014-longest-common-prefix](https://github.com/ADI032912/LeetCode-DSA/tree/master/0014-longest-common-prefix) |
+| [0039-combination-sum](https://github.com/ADI032912/LeetCode-DSA/tree/master/0039-combination-sum) |
 | [0041-first-missing-positive](https://github.com/ADI032912/LeetCode-DSA/tree/master/0041-first-missing-positive) |
 | [0042-trapping-rain-water](https://github.com/ADI032912/LeetCode-DSA/tree/master/0042-trapping-rain-water) |
 | [0075-sort-colors](https://github.com/ADI032912/LeetCode-DSA/tree/master/0075-sort-colors) |
@@ -375,6 +376,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/ADI032912/LeetCode-DSA/tree/master/0022-generate-parentheses) |
+| [0039-combination-sum](https://github.com/ADI032912/LeetCode-DSA/tree/master/0039-combination-sum) |
 | [0077-combinations](https://github.com/ADI032912/LeetCode-DSA/tree/master/0077-combinations) |
 | [0089-gray-code](https://github.com/ADI032912/LeetCode-DSA/tree/master/0089-gray-code) |
 ## Minimax
